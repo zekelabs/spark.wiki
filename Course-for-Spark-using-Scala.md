@@ -43,11 +43,6 @@
 * JDBC To Other Databases
 * Troubleshooting
 
-### Performance Tuning
-* Caching Data In Memory
-* Compatibility with Apache Hive
-* Unsupported Hive Functionality
-
 ### Spark Streaming
 * Micro batch
 * Discretized Streams (DStreams)
@@ -74,6 +69,9 @@
 * Model Selection via Cross-Validation
 
 ### Tuning Spark
+* Caching Data In Memory
+* Compatibility with Apache Hive
+* Unsupported Hive Functionality
 * Data Serialization
 * Memory Tuning
 * Determining Memory Consumption
